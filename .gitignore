@@ -1,0 +1,5 @@
+models/
+__pycache__/
+.venv/
+*.tgz
+.DS_Store

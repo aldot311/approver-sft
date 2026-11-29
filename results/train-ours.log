@@ -1,0 +1,67 @@
+W1129 09:08:38.374000 70097 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 15878.75it/s]
+models/uv-cache/archive-v0/YfRPOm3zymUAtPF5/lib/python3.12/site-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+trainable params: 33,030,144 || all params: 4,055,498,240 || trainable%: 0.8145
+epoch 1 step 1/60 loss 1.7184 13s
+epoch 1 step 2/60 loss 1.6067 24s
+epoch 1 step 3/60 loss 1.5628 35s
+epoch 1 step 4/60 loss 1.2705 46s
+epoch 1 step 5/60 loss 1.2027 57s
+epoch 1 step 6/60 loss 1.2861 68s
+epoch 1 step 7/60 loss 1.5212 80s
+epoch 1 step 8/60 loss 1.3454 91s
+epoch 1 step 9/60 loss 1.1386 102s
+epoch 1 step 10/60 loss 1.2712 113s
+epoch 1 step 11/60 loss 1.3038 124s
+epoch 1 step 12/60 loss 1.0654 136s
+epoch 1 step 13/60 loss 0.8718 147s
+epoch 1 step 14/60 loss 0.8525 159s
+epoch 1 step 15/60 loss 0.9709 171s
+epoch 1 step 16/60 loss 0.7119 182s
+epoch 1 step 17/60 loss 1.3047 194s
+epoch 1 step 18/60 loss 1.3336 205s
+epoch 1 step 19/60 loss 0.9312 216s
+epoch 1 step 20/60 loss 0.6756 224s
+epoch 2 step 21/60 loss 0.8428 235s
+epoch 2 step 22/60 loss 0.7745 245s
+epoch 2 step 23/60 loss 0.8128 257s
+epoch 2 step 24/60 loss 0.7166 269s
+epoch 2 step 25/60 loss 0.6214 280s
+epoch 2 step 26/60 loss 0.6840 291s
+epoch 2 step 27/60 loss 0.7607 302s
+epoch 2 step 28/60 loss 0.7176 313s
+epoch 2 step 29/60 loss 0.4313 324s
+epoch 2 step 30/60 loss 0.6555 335s
+epoch 2 step 31/60 loss 0.7425 346s
+epoch 2 step 32/60 loss 0.7659 358s
+epoch 2 step 33/60 loss 0.8173 369s
+epoch 2 step 34/60 loss 0.4490 380s
+epoch 2 step 35/60 loss 0.8178 390s
+epoch 2 step 36/60 loss 0.5838 401s
+epoch 2 step 37/60 loss 0.5528 411s
+epoch 2 step 38/60 loss 0.9812 422s
+epoch 2 step 39/60 loss 0.6232 433s
+epoch 2 step 40/60 loss 0.5844 441s
+epoch 3 step 41/60 loss 0.4557 451s
+epoch 3 step 42/60 loss 0.4651 463s
+epoch 3 step 43/60 loss 0.7968 473s
+epoch 3 step 44/60 loss 0.2518 483s
+epoch 3 step 45/60 loss 0.5965 495s
+epoch 3 step 46/60 loss 0.7048 506s
+epoch 3 step 47/60 loss 0.4159 518s
+epoch 3 step 48/60 loss 0.5736 528s
+epoch 3 step 49/60 loss 0.4270 538s
+epoch 3 step 50/60 loss 0.5803 549s
+epoch 3 step 51/60 loss 0.5692 559s
+epoch 3 step 52/60 loss 0.6118 572s
+epoch 3 step 53/60 loss 0.5325 583s
+epoch 3 step 54/60 loss 0.4003 594s
+epoch 3 step 55/60 loss 0.3419 605s
+epoch 3 step 56/60 loss 0.2677 615s
+epoch 3 step 57/60 loss 0.5331 627s
+epoch 3 step 58/60 loss 0.3767 638s
+epoch 3 step 59/60 loss 0.2886 650s
+epoch 3 step 60/60 loss 0.5308 658s
+saved models/ours-adapter
