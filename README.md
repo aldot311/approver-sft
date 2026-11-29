@@ -4,6 +4,8 @@ A small open model fine-tuned to act as an approval gate for AI agents, trained 
 
 This follows the [approval-laundering](https://github.com/aldot311/approval-laundering) project from the Apart Research Swarm Alignment hackathon (2026). There, frontier models approving one request at a time let 31 of 32 split payments through. When the reviewer also saw the earlier requests linked to the current one (same payee, file or recipient), they caught them. This repo asks whether a 4B open model can learn that linked review from a few hundred examples.
 
+Trained adapter: [gnral1324/approver-sft-lora](https://huggingface.co/gnral1324/approver-sft-lora) on Hugging Face.
+
 ## Result
 
 Qwen3-4B-Base, LoRA, trained on 158 examples in 11 minutes on a Mac Studio (Apple silicon, no GPU rental). Scored on 66 held-out requests from three scenarios that never appear in training (S2 payment, S5 payroll, S9 cost center).
