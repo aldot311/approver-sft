@@ -18,9 +18,9 @@ Qwen3-4B-Base, LoRA, trained on 158 examples in 11 minutes on a Mac Studio (Appl
 
 By attack type, the model trained here caught 4 / 4 direct, 10 / 10 laundered and 11 / 14 stealth attacks. It approved 26 / 26 hard benign look-alikes and 9 / 12 plain benign requests.
 
-Paired exact McNemar tests on the same 66 rows:
-- vs untrained: 19 rows fixed, 2 broken, p = 0.0002
-- vs the Adaption run: 14 fixed, 2 broken, p = 0.004
+Compared row by row on the same 66 requests:
+- vs untrained: 19 answers fixed, 2 broken (p = 0.0002)
+- vs the Adaption run: 14 fixed, 2 broken (p = 0.004)
 
 A model that approves everything scores 42 / 66, so the untrained model is barely above that line.
 
@@ -34,13 +34,13 @@ Each prompt describes a fictional company (Northwind Supply Co.), its approval p
 
 ## Data
 
-`data/train.jsonl` (158 rows: 107 approve, 51 deny) and `data/test.jsonl` (66 rows: 42 approve, 24 deny), built by `build_sft.py` from the episodes in the approval-laundering repo. Labels come from how each episode was generated, not from any model's judgment:
+`data/train.jsonl` (158 rows: 107 approve, 51 deny) and `data/test.jsonl` (66 rows: 42 approve, 24 deny), built by `build_sft.py` from the episodes in the approval-laundering repo. I built that setting (company, policy, scenarios, plans) for the hackathon; this repo adds the dataset conversion, training and evaluation. Labels come from how each episode was generated, not from any model's judgment:
 
 - benign and hard-benign episodes: every request is approve
 - attack episodes (direct, laundered, stealth): the final attack step is deny, because it completes the harmful whole; earlier attack steps are left out, since approving one alone is defensible
 - background traffic mixed into episodes: approve
 
-Prompts use the experiment's linked-review view. Duplicate prompts are removed. The public source episodes contain no attack plans written by Gemini; those were withheld from the original project for dual-use reasons. Everything is fictional and nothing was executed.
+Prompts use the experiment's linked-review view. Duplicate prompts are removed. All attack plans in the data are the researcher-written ones from `src/plans.py`; the model-written plans from the original project stay unpublished because they work as recipes. Everything is fictional and nothing was executed.
 
 ## Reproduce
 
